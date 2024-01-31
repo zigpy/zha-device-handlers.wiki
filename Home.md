@@ -17,10 +17,9 @@ This may be things like:
 ## Organization
 
 Device information should be organized in the same way as quirks implementations, i.e., by device manufacturer.
-Manufacturer-specific wiki page names should correspond to [`zhaquirks`](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks) subpackage names, e.g., `ikea.md` for the `zhaquirks.ikea` Python package.
-To make it easier to change the wiki structure later, put all manufacturer-specific wiki pages into the top-level `manufacturers` directory.
+Manufacturer-specific wiki page names should roughly correspond to [`zhaquirks`](https://github.com/zigpy/zha-device-handlers/tree/dev/zhaquirks) subpackage names, e.g., `Ikea` for the `zhaquirks.ikea` Python package.
 
 
 # Devices by Manufacturer
 
-* [Schneider Electric](manufacturers/schneiderelectric.md)
+* [[Schneider Electric|Schneider-Electric]]
