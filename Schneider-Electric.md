@@ -20,7 +20,7 @@
     - [PUCK/DIMMER/1 ❔](#puckdimmer1-)
     - [LK Dimmer](#lk-dimmer)
     - [NHPB/DIMMER/1 ❔](#nhpbdimmer1-)
-    - [NHROTARY/DIMMER/1 ❔](#nhrotarydimmer1-)
+    - [NHROTARY/DIMMER/1 ✅](#nhrotarydimmer1-)
     - [U201DST600ZB ❔](#u201dst600zb-)
     - [U202DST600ZB ❔](#u202dst600zb-)
   - [Plugs](#plug)
@@ -6686,7 +6686,9 @@ From [Jeedom community](https://community.jeedom.com/t/ajout-bp-dimmer-schneider
 
 </details>
 
-#### NHROTARY/DIMMER/1 ❔
+#### NHROTARY/DIMMER/1 ✅
+
+Partial support has been added for changing the ballast control mode.
 
 See also: https://github.com/zigpy/zha-device-handlers/pull/2955
 
