@@ -61,6 +61,7 @@ Status :
 
 Sources :
 
+- [Schneider Electric Zigbee specifications](https://drive.google.com/file/d/1rM9iVhAB-AlWwWhvpEtcReSpEATi7aVH/view)
 - [wiserapp](https://github.com/Signalare/com.se.wiserapp) for [Homey](https://homey.app/en-us/app/com.se.wiserapp/Schneider-Electric/)
 - [deconz-rest-plugin wiser](https://github.com/dresden-elektronik/deconz-rest-plugin/tree/master/devices/wiser)
 - [deconz-rest-plugin merten](https://github.com/dresden-elektronik/deconz-rest-plugin/tree/master/devices/merten)
